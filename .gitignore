@@ -1,0 +1,16 @@
+# The original game files (not part of this repository; see README.md)
+/original/
+
+# Portable toolchain and Python environment (see README.md)
+/tools/
+/.venv/
+
+# Build outputs
+/build/
+
+# Steamworks import libraries, generated from third_party/steamworks/*.def by scripts/gen_steam_libs.ps1
+/third_party/steamworks/lib/
+
+# reccmp's user-local paths
+/reccmp-user.yml
+/reccmp-build.yml

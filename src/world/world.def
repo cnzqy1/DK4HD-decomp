@@ -1,0 +1,6 @@
+EXPORTS
+    GetFixFleetProc
+    GetFixForceProc
+    GetFixItemProc
+    GetFixPersonProc
+    GetFixTownProc

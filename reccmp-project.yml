@@ -1,0 +1,31 @@
+targets:
+  DK4HD:
+    filename: DK4HD_jp.exe
+    source-root:
+      - src/dk4hd
+      - src/ktgl
+      - src/ktsl2
+    hash:
+      sha256: d998dd543cc490e7185d810280f8765fb929f240ac8a709e7d2ce665dab11e70
+    encoding: cp932
+
+  WORLD0:
+    filename: World0.dll
+    source-root: src/world
+    hash:
+      sha256: 0ac5d2e231a507966b91603e55ee771960a97e217083497b2ff4eae4c8fff4e5
+    encoding: cp932
+
+  WORLD1:
+    filename: World1.dll
+    source-root: src/world
+    hash:
+      sha256: 65ee071160812d8ae7707fe599ef83461cd38a89b239fa7fb76d55776deaad0e
+    encoding: cp932
+
+  LAUNCHER:
+    filename: DK4HDLauncher.exe
+    source-root: src/launcher
+    hash:
+      sha256: 3ae60083e465a9388d202bad7761f01c047758404ad44141e7ddb8ffc84fa634
+    encoding: utf-8

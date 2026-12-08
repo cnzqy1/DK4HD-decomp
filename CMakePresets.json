@@ -1,0 +1,46 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "dk4hd-x64",
+      "displayName": "DK4HD x64 (DK4HD_jp.exe + World0/1.dll + Shaders)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/x64",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "cl.exe",
+        "CMAKE_CXX_COMPILER": "cl.exe",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "DK4HD_BUILD_X64": "ON",
+        "DK4HD_BUILD_LAUNCHER": "OFF"
+      }
+    },
+    {
+      "name": "launcher-x86",
+      "displayName": "DK4HDLauncher x86 (Static MFC Unicode)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/x86",
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "cl.exe",
+        "CMAKE_CXX_COMPILER": "cl.exe",
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "DK4HD_BUILD_X64": "OFF",
+        "DK4HD_BUILD_LAUNCHER": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "dk4hd-x64",
+      "configurePreset": "dk4hd-x64"
+    },
+    {
+      "name": "launcher-x86",
+      "configurePreset": "launcher-x86"
+    }
+  ]
+}
