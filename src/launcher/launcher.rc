@@ -1,0 +1,282 @@
+#include "resource.h"
+#include <afxres.h>
+
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(65001)
+
+/////////////////////////////////////////////////////////////////////////////
+// Custom Data
+
+IDR_KAWANAKA_KEY        KAWANAKA_KEY            "res\\kawanaka_key_157.bin"
+
+/////////////////////////////////////////////////////////////////////////////
+// Icons (declared before the cursor: the original numbers its RT_ICON images 1..25 and the RT_CURSOR image 26)
+
+IDR_MAINFRAME           ICON                    "res\\ico\\icon_128.ico"
+IDI_LANG_JP             ICON                    "res\\ico\\icon_80.ico"
+IDI_LANG_TC             ICON                    "res\\ico\\icon_81.ico"
+IDI_LANG_KR             ICON                    "res\\ico\\icon_82.ico"
+IDI_LANG_SC             ICON                    "res\\ico\\icon_83.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+// Cursor
+
+IDC_CURSOR_HAND         CURSOR                  "res\\cur_136.cur"
+
+/////////////////////////////////////////////////////////////////////////////
+// Bitmaps
+
+IDB_BG_JP               BITMAP                  "res\\bmp\\bg_141.bmp"
+IDB_BG_TC               BITMAP                  "res\\bmp\\bg_142.bmp"
+IDB_BG_KR               BITMAP                  "res\\bmp\\bg_143.bmp"
+IDB_BG_SC               BITMAP                  "res\\bmp\\bg_145.bmp"
+30ANNIVERSARYD          BITMAP                  "res\\bmp\\30ANNIVERSARYD.bmp"
+30ANNIVERSARYF          BITMAP                  "res\\bmp\\30ANNIVERSARYF.bmp"
+30ANNIVERSARYU          BITMAP                  "res\\bmp\\30ANNIVERSARYU.bmp"
+30ANNIVERSARYX          BITMAP                  "res\\bmp\\30ANNIVERSARYX.bmp"
+BATSUD                  BITMAP                  "res\\bmp\\BATSUD.bmp"
+BATSUF                  BITMAP                  "res\\bmp\\BATSUF.bmp"
+BATSUU                  BITMAP                  "res\\bmp\\BATSUU.bmp"
+BATSUX                  BITMAP                  "res\\bmp\\BATSUX.bmp"
+DK4HD_JP_CONFIGD        BITMAP                  "res\\bmp\\DK4HD_JP_CONFIGD.bmp"
+DK4HD_JP_CONFIGF        BITMAP                  "res\\bmp\\DK4HD_JP_CONFIGF.bmp"
+DK4HD_JP_CONFIGU        BITMAP                  "res\\bmp\\DK4HD_JP_CONFIGU.bmp"
+DK4HD_JP_CONFIGX        BITMAP                  "res\\bmp\\DK4HD_JP_CONFIGX.bmp"
+DK4HD_JP_CONTACTD       BITMAP                  "res\\bmp\\DK4HD_JP_CONTACTD.bmp"
+DK4HD_JP_CONTACTF       BITMAP                  "res\\bmp\\DK4HD_JP_CONTACTF.bmp"
+DK4HD_JP_CONTACTU       BITMAP                  "res\\bmp\\DK4HD_JP_CONTACTU.bmp"
+DK4HD_JP_CONTACTX       BITMAP                  "res\\bmp\\DK4HD_JP_CONTACTX.bmp"
+DK4HD_JP_GAME_STARTD    BITMAP                  "res\\bmp\\DK4HD_JP_GAME_STARTD.bmp"
+DK4HD_JP_GAME_STARTF    BITMAP                  "res\\bmp\\DK4HD_JP_GAME_STARTF.bmp"
+DK4HD_JP_GAME_STARTU    BITMAP                  "res\\bmp\\DK4HD_JP_GAME_STARTU.bmp"
+DK4HD_JP_GAME_STARTX    BITMAP                  "res\\bmp\\DK4HD_JP_GAME_STARTX.bmp"
+DK4HD_JP_LINKKOUSHIKID  BITMAP                  "res\\bmp\\DK4HD_JP_LINKKOUSHIKID.bmp"
+DK4HD_JP_LINKKOUSHIKIF  BITMAP                  "res\\bmp\\DK4HD_JP_LINKKOUSHIKIF.bmp"
+DK4HD_JP_LINKKOUSHIKIU  BITMAP                  "res\\bmp\\DK4HD_JP_LINKKOUSHIKIU.bmp"
+DK4HD_JP_LINKKOUSHIKIX  BITMAP                  "res\\bmp\\DK4HD_JP_LINKKOUSHIKIX.bmp"
+DK4HD_JP_MANUALD        BITMAP                  "res\\bmp\\DK4HD_JP_MANUALD.bmp"
+DK4HD_JP_MANUALF        BITMAP                  "res\\bmp\\DK4HD_JP_MANUALF.bmp"
+DK4HD_JP_MANUALU        BITMAP                  "res\\bmp\\DK4HD_JP_MANUALU.bmp"
+DK4HD_JP_MANUALX        BITMAP                  "res\\bmp\\DK4HD_JP_MANUALX.bmp"
+DK4HD_JP_READMED        BITMAP                  "res\\bmp\\DK4HD_JP_READMED.bmp"
+DK4HD_JP_READMEF        BITMAP                  "res\\bmp\\DK4HD_JP_READMEF.bmp"
+DK4HD_JP_READMEU        BITMAP                  "res\\bmp\\DK4HD_JP_READMEU.bmp"
+DK4HD_JP_READMEX        BITMAP                  "res\\bmp\\DK4HD_JP_READMEX.bmp"
+DK4HD_KR_CONFIGD        BITMAP                  "res\\bmp\\DK4HD_KR_CONFIGD.bmp"
+DK4HD_KR_CONFIGF        BITMAP                  "res\\bmp\\DK4HD_KR_CONFIGF.bmp"
+DK4HD_KR_CONFIGU        BITMAP                  "res\\bmp\\DK4HD_KR_CONFIGU.bmp"
+DK4HD_KR_CONFIGX        BITMAP                  "res\\bmp\\DK4HD_KR_CONFIGX.bmp"
+DK4HD_KR_CONTACTD       BITMAP                  "res\\bmp\\DK4HD_KR_CONTACTD.bmp"
+DK4HD_KR_CONTACTF       BITMAP                  "res\\bmp\\DK4HD_KR_CONTACTF.bmp"
+DK4HD_KR_CONTACTU       BITMAP                  "res\\bmp\\DK4HD_KR_CONTACTU.bmp"
+DK4HD_KR_CONTACTX       BITMAP                  "res\\bmp\\DK4HD_KR_CONTACTX.bmp"
+DK4HD_KR_GAME_STARTD    BITMAP                  "res\\bmp\\DK4HD_KR_GAME_STARTD.bmp"
+DK4HD_KR_GAME_STARTF    BITMAP                  "res\\bmp\\DK4HD_KR_GAME_STARTF.bmp"
+DK4HD_KR_GAME_STARTU    BITMAP                  "res\\bmp\\DK4HD_KR_GAME_STARTU.bmp"
+DK4HD_KR_GAME_STARTX    BITMAP                  "res\\bmp\\DK4HD_KR_GAME_STARTX.bmp"
+DK4HD_KR_LINKKOUSHIKID  BITMAP                  "res\\bmp\\DK4HD_KR_LINKKOUSHIKID.bmp"
+DK4HD_KR_LINKKOUSHIKIF  BITMAP                  "res\\bmp\\DK4HD_KR_LINKKOUSHIKIF.bmp"
+DK4HD_KR_LINKKOUSHIKIU  BITMAP                  "res\\bmp\\DK4HD_KR_LINKKOUSHIKIU.bmp"
+DK4HD_KR_LINKKOUSHIKIX  BITMAP                  "res\\bmp\\DK4HD_KR_LINKKOUSHIKIX.bmp"
+DK4HD_KR_MANUALD        BITMAP                  "res\\bmp\\DK4HD_KR_MANUALD.bmp"
+DK4HD_KR_MANUALF        BITMAP                  "res\\bmp\\DK4HD_KR_MANUALF.bmp"
+DK4HD_KR_MANUALU        BITMAP                  "res\\bmp\\DK4HD_KR_MANUALU.bmp"
+DK4HD_KR_MANUALX        BITMAP                  "res\\bmp\\DK4HD_KR_MANUALX.bmp"
+DK4HD_KR_READMED        BITMAP                  "res\\bmp\\DK4HD_KR_READMED.bmp"
+DK4HD_KR_READMEF        BITMAP                  "res\\bmp\\DK4HD_KR_READMEF.bmp"
+DK4HD_KR_READMEU        BITMAP                  "res\\bmp\\DK4HD_KR_READMEU.bmp"
+DK4HD_KR_READMEX        BITMAP                  "res\\bmp\\DK4HD_KR_READMEX.bmp"
+DK4HD_SC_CONFIGD        BITMAP                  "res\\bmp\\DK4HD_SC_CONFIGD.bmp"
+DK4HD_SC_CONFIGF        BITMAP                  "res\\bmp\\DK4HD_SC_CONFIGF.bmp"
+DK4HD_SC_CONFIGU        BITMAP                  "res\\bmp\\DK4HD_SC_CONFIGU.bmp"
+DK4HD_SC_CONFIGX        BITMAP                  "res\\bmp\\DK4HD_SC_CONFIGX.bmp"
+DK4HD_SC_CONTACTD       BITMAP                  "res\\bmp\\DK4HD_SC_CONTACTD.bmp"
+DK4HD_SC_CONTACTF       BITMAP                  "res\\bmp\\DK4HD_SC_CONTACTF.bmp"
+DK4HD_SC_CONTACTU       BITMAP                  "res\\bmp\\DK4HD_SC_CONTACTU.bmp"
+DK4HD_SC_CONTACTX       BITMAP                  "res\\bmp\\DK4HD_SC_CONTACTX.bmp"
+DK4HD_SC_GAME_STARTD    BITMAP                  "res\\bmp\\DK4HD_SC_GAME_STARTD.bmp"
+DK4HD_SC_GAME_STARTF    BITMAP                  "res\\bmp\\DK4HD_SC_GAME_STARTF.bmp"
+DK4HD_SC_GAME_STARTU    BITMAP                  "res\\bmp\\DK4HD_SC_GAME_STARTU.bmp"
+DK4HD_SC_GAME_STARTX    BITMAP                  "res\\bmp\\DK4HD_SC_GAME_STARTX.bmp"
+DK4HD_SC_LINKKOUSHIKID  BITMAP                  "res\\bmp\\DK4HD_SC_LINKKOUSHIKID.bmp"
+DK4HD_SC_LINKKOUSHIKIF  BITMAP                  "res\\bmp\\DK4HD_SC_LINKKOUSHIKIF.bmp"
+DK4HD_SC_LINKKOUSHIKIU  BITMAP                  "res\\bmp\\DK4HD_SC_LINKKOUSHIKIU.bmp"
+DK4HD_SC_LINKKOUSHIKIX  BITMAP                  "res\\bmp\\DK4HD_SC_LINKKOUSHIKIX.bmp"
+DK4HD_SC_MANUALD        BITMAP                  "res\\bmp\\DK4HD_SC_MANUALD.bmp"
+DK4HD_SC_MANUALF        BITMAP                  "res\\bmp\\DK4HD_SC_MANUALF.bmp"
+DK4HD_SC_MANUALU        BITMAP                  "res\\bmp\\DK4HD_SC_MANUALU.bmp"
+DK4HD_SC_MANUALX        BITMAP                  "res\\bmp\\DK4HD_SC_MANUALX.bmp"
+DK4HD_SC_READMED        BITMAP                  "res\\bmp\\DK4HD_SC_READMED.bmp"
+DK4HD_SC_READMEF        BITMAP                  "res\\bmp\\DK4HD_SC_READMEF.bmp"
+DK4HD_SC_READMEU        BITMAP                  "res\\bmp\\DK4HD_SC_READMEU.bmp"
+DK4HD_SC_READMEX        BITMAP                  "res\\bmp\\DK4HD_SC_READMEX.bmp"
+DK4HD_TC_CONFIGD        BITMAP                  "res\\bmp\\DK4HD_TC_CONFIGD.bmp"
+DK4HD_TC_CONFIGF        BITMAP                  "res\\bmp\\DK4HD_TC_CONFIGF.bmp"
+DK4HD_TC_CONFIGU        BITMAP                  "res\\bmp\\DK4HD_TC_CONFIGU.bmp"
+DK4HD_TC_CONFIGX        BITMAP                  "res\\bmp\\DK4HD_TC_CONFIGX.bmp"
+DK4HD_TC_CONTACTD       BITMAP                  "res\\bmp\\DK4HD_TC_CONTACTD.bmp"
+DK4HD_TC_CONTACTF       BITMAP                  "res\\bmp\\DK4HD_TC_CONTACTF.bmp"
+DK4HD_TC_CONTACTU       BITMAP                  "res\\bmp\\DK4HD_TC_CONTACTU.bmp"
+DK4HD_TC_CONTACTX       BITMAP                  "res\\bmp\\DK4HD_TC_CONTACTX.bmp"
+DK4HD_TC_GAME_STARTD    BITMAP                  "res\\bmp\\DK4HD_TC_GAME_STARTD.bmp"
+DK4HD_TC_GAME_STARTF    BITMAP                  "res\\bmp\\DK4HD_TC_GAME_STARTF.bmp"
+DK4HD_TC_GAME_STARTU    BITMAP                  "res\\bmp\\DK4HD_TC_GAME_STARTU.bmp"
+DK4HD_TC_GAME_STARTX    BITMAP                  "res\\bmp\\DK4HD_TC_GAME_STARTX.bmp"
+DK4HD_TC_LINKKOUSHIKID  BITMAP                  "res\\bmp\\DK4HD_TC_LINKKOUSHIKID.bmp"
+DK4HD_TC_LINKKOUSHIKIF  BITMAP                  "res\\bmp\\DK4HD_TC_LINKKOUSHIKIF.bmp"
+DK4HD_TC_LINKKOUSHIKIU  BITMAP                  "res\\bmp\\DK4HD_TC_LINKKOUSHIKIU.bmp"
+DK4HD_TC_LINKKOUSHIKIX  BITMAP                  "res\\bmp\\DK4HD_TC_LINKKOUSHIKIX.bmp"
+DK4HD_TC_MANUALD        BITMAP                  "res\\bmp\\DK4HD_TC_MANUALD.bmp"
+DK4HD_TC_MANUALF        BITMAP                  "res\\bmp\\DK4HD_TC_MANUALF.bmp"
+DK4HD_TC_MANUALU        BITMAP                  "res\\bmp\\DK4HD_TC_MANUALU.bmp"
+DK4HD_TC_MANUALX        BITMAP                  "res\\bmp\\DK4HD_TC_MANUALX.bmp"
+DK4HD_TC_READMED        BITMAP                  "res\\bmp\\DK4HD_TC_READMED.bmp"
+DK4HD_TC_READMEF        BITMAP                  "res\\bmp\\DK4HD_TC_READMEF.bmp"
+DK4HD_TC_READMEU        BITMAP                  "res\\bmp\\DK4HD_TC_READMEU.bmp"
+DK4HD_TC_READMEX        BITMAP                  "res\\bmp\\DK4HD_TC_READMEX.bmp"
+ENQUETED                BITMAP                  "res\\bmp\\ENQUETED.bmp"
+ENQUETEF                BITMAP                  "res\\bmp\\ENQUETEF.bmp"
+ENQUETEU                BITMAP                  "res\\bmp\\ENQUETEU.bmp"
+ENQUETEX                BITMAP                  "res\\bmp\\ENQUETEX.bmp"
+MYGAMECITYD             BITMAP                  "res\\bmp\\MYGAMECITYD.bmp"
+MYGAMECITYF             BITMAP                  "res\\bmp\\MYGAMECITYF.bmp"
+MYGAMECITYU             BITMAP                  "res\\bmp\\MYGAMECITYU.bmp"
+MYGAMECITYX             BITMAP                  "res\\bmp\\MYGAMECITYX.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+// Menu
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "E&Xit",                       ID_APP_EXIT
+        MENUITEM "EXIT",                        ID_MENU_EXIT
+    END
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// Accelerator
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    VK_ESCAPE,      ID_MENU_EXIT,           VIRTKEY, NOINVERT
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// Dialogs
+
+IDD_LAUNCHER_VIEW DIALOGEX 0, 0, 733, 639
+STYLE DS_SETFONT | WS_CHILD
+FONT 9, "ＭＳ Ｐゴシック", 0, 0, 0x0
+BEGIN
+    COMBOBOX        IDC_LAUNCHER_COMBO_LANG,496,12,208,146,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "DK4HD_JP_GAME_START",IDC_BTN_JP_GAME_START,"Button",BS_OWNERDRAW,494,168,232,100
+    CONTROL         "DK4HD_TC_GAME_START",IDC_BTN_TC_GAME_START,"Button",BS_OWNERDRAW,494,168,232,100
+    CONTROL         "DK4HD_KR_GAME_START",IDC_BTN_KR_GAME_START,"Button",BS_OWNERDRAW,494,168,232,100
+    CONTROL         "DK4HD_SC_GAME_START",IDC_BTN_SC_GAME_START,"Button",BS_OWNERDRAW,494,168,232,100
+    CONTROL         "DK4HD_JP_README",IDC_BTN_JP_README,"Button",BS_OWNERDRAW,494,284,232,40
+    CONTROL         "DK4HD_TC_README",IDC_BTN_TC_README,"Button",BS_OWNERDRAW,494,284,232,40
+    CONTROL         "DK4HD_KR_README",IDC_BTN_KR_README,"Button",BS_OWNERDRAW,494,284,232,40
+    CONTROL         "DK4HD_SC_README",IDC_BTN_SC_README,"Button",BS_OWNERDRAW,494,284,232,40
+    CONTROL         "DK4HD_JP_CONFIG",IDC_BTN_JP_CONFIG,"Button",BS_OWNERDRAW,494,398,232,40
+    CONTROL         "DK4HD_TC_CONFIG",IDC_BTN_TC_CONFIG,"Button",BS_OWNERDRAW,494,398,232,40
+    CONTROL         "DK4HD_KR_CONFIG",IDC_BTN_KR_CONFIG,"Button",BS_OWNERDRAW,494,398,232,40
+    CONTROL         "DK4HD_SC_CONFIG",IDC_BTN_SC_CONFIG,"Button",BS_OWNERDRAW,494,398,232,40
+    CONTROL         "DK4HD_JP_MANUAL",IDC_BTN_JP_MANUAL,"Button",BS_OWNERDRAW,494,502,232,40
+    CONTROL         "DK4HD_TC_MANUAL",IDC_BTN_TC_MANUAL,"Button",BS_OWNERDRAW,494,502,232,40
+    CONTROL         "DK4HD_KR_MANUAL",IDC_BTN_KR_MANUAL,"Button",BS_OWNERDRAW,494,502,232,40
+    CONTROL         "DK4HD_SC_MANUAL",IDC_BTN_SC_MANUAL,"Button",BS_OWNERDRAW,494,502,232,40
+    CONTROL         "DK4HD_JP_CONTACT",IDC_BTN_JP_CONTACT,"Button",BS_OWNERDRAW,494,606,232,40
+    CONTROL         "DK4HD_TC_CONTACT",IDC_BTN_TC_CONTACT,"Button",BS_OWNERDRAW,494,606,232,40
+    CONTROL         "DK4HD_KR_CONTACT",IDC_BTN_KR_CONTACT,"Button",BS_OWNERDRAW,494,606,232,40
+    CONTROL         "DK4HD_SC_CONTACT",IDC_BTN_SC_CONTACT,"Button",BS_OWNERDRAW,494,606,232,40
+    CONTROL         "ENQUETE",IDC_BTN_ENQUETE,"Button",BS_OWNERDRAW,45,560,202,46
+    CONTROL         "MYGAMECITY",IDC_BTN_MYGAMECITY,"Button",BS_OWNERDRAW,264,560,202,46
+    CONTROL         "30ANNIVERSARY",IDC_BTN_30ANNIVERSARY,"Button",BS_OWNERDRAW,485,560,202,46
+    CONTROL         "BATSU",IDC_BTN_CLOSE,"Button",BS_OWNERDRAW,708,13,18,18
+    LTEXT           "",IDC_LAUNCHER_STATIC_VER,80,82,28,8,SS_CENTERIMAGE
+    CONTROL         "DK4HD_JP_LINKKOUSHIKI",IDC_BTN_JP_LINKKOUSHIKI,"Button",BS_OWNERDRAW,494,486,232,40
+    CONTROL         "DK4HD_TC_LINKKOUSHIKI",IDC_BTN_TC_LINKKOUSHIKI,"Button",BS_OWNERDRAW,494,486,232,40
+    CONTROL         "DK4HD_KR_LINKKOUSHIKI",IDC_BTN_KR_LINKKOUSHIKI,"Button",BS_OWNERDRAW,494,486,232,40
+    CONTROL         "DK4HD_SC_LINKKOUSHIKI",IDC_BTN_SC_LINKKOUSHIKI,"Button",BS_OWNERDRAW,494,486,232,40
+END
+
+IDD_CONFIG_DLG DIALOGEX 0, 0, 315, 230
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "ダイアログ"
+FONT 9, "MS UI Gothic", 0, 0, 0x0
+BEGIN
+    LTEXT           "WINDOWMODE",IDC_CONFIG_LABEL_WINMODE,20,16,50,8
+    CONTROL         "FULLSCREEN",IDC_CONFIG_FULLSCREEN,"Button",BS_AUTORADIOBUTTON,75,16,50,8
+    CONTROL         "WINDOW",IDC_CONFIG_WINDOW,"Button",BS_AUTORADIOBUTTON | WS_GROUP,145,16,40,8
+    LTEXT           "SCREENSIZE",IDC_CONFIG_LABEL_RES,20,36,50,8
+    COMBOBOX        IDC_CONFIG_RESOLUTION,75,35,120,146,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "BGM",IDC_CONFIG_LABEL_BGM,20,60,50,8
+    CONTROL         "BGMON",IDC_CONFIG_BGM_ON,"Button",BS_AUTORADIOBUTTON | WS_GROUP,75,60,56,8
+    CONTROL         "BGMOFF",IDC_CONFIG_BGM_OFF,"Button",BS_AUTORADIOBUTTON,145,60,56,8
+    LTEXT           "SE",IDC_CONFIG_LABEL_SE,20,80,50,8
+    CONTROL         "SEON",IDC_CONFIG_SE_ON,"Button",BS_AUTORADIOBUTTON | WS_GROUP,75,80,56,8
+    CONTROL         "SEOFF",IDC_CONFIG_SE_OFF,"Button",BS_AUTORADIOBUTTON,145,80,56,8
+    LTEXT           "DK4HD Game Version:",IDC_CONFIG_VER_GAME,20,106,260,8
+    LTEXT           "Launcher Version:",IDC_CONFIG_VER_LAUNCHER,20,126,259,8
+    GROUPBOX        "Save data path",IDC_CONFIG_GROUP_SAVEDATA,15,146,276,40
+    CONTROL         "",IDC_CONFIG_EDIT_SAVEDATA,"Edit",ES_AUTOHSCROLL | ES_READONLY | WS_TABSTOP,20,163,268,14
+    PUSHBUTTON      "INIT",IDC_CONFIG_INIT,126,200,50,16
+    DEFPUSHBUTTON   "DECIDE",IDOK,201,200,50,16,WS_GROUP
+    PUSHBUTTON      "CANCEL",IDCANCEL,256,200,50,16
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// String Table
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "DK4HD_Lancher"
+    IDS_CONFIG_TITLE        "起動環境設定"
+    IDS_CONFIG_NOTE         "※詳細については「マニュアル」をご覧ください"
+    IDS_FONT_FACE           "ＭＳ ゴシック"
+    AFX_IDS_APP_TITLE       "DK4HD_Lancher"
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// Version
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x1L
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000903a4"
+        BEGIN
+            VALUE "CompanyName", "KOEI TECMO GAMES CO., LTD."
+            VALUE "FileDescription", "DK4HD Launcher"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "DK4HDLauncher.exe"
+            VALUE "LegalCopyright", "(C)1999-2021 KOEI TECMO GAMES Co., Ltd. All rights reserved."
+            VALUE "LegalTrademarks", "DK4HD Launcher"
+            VALUE "OriginalFilename", "DK4HDLauncher.exe"
+            VALUE "ProductName", "DK4HD Launcher"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x9, 932
+    END
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// Standard MFC Japanese Resources
+
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+#include "l.jpn\afxres.rc"
