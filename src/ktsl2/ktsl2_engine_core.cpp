@@ -17385,7 +17385,7 @@ int32_t Engine_CreateSoundInstance(
 
     SoundParamDesc6b desc;
     SoundParamDesc_Ctor(&desc, asset, subKey);
-    if ((desc.flags & 1u) == 0) return -57;
+    if ((desc.flags & 1u) != 0) return -57;
 
     uint32_t engFlags = *(uint32_t*)(self + 0x200);
     if (engFlags & 1u) desc.flags |= 0x20u;
